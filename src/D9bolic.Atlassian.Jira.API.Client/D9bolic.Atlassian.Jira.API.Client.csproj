@@ -11,7 +11,8 @@
         <PackageId>D9bolic.Atlassian.Jira.API.Client</PackageId>
         <Authors>D9bolic</Authors>
         <Description>Strongly typed .NET client for the Atlassian Jira REST API, generated with the D9bolic API client generator.</Description>
-        <Version>0.0.1</Version>
+        <Version>0.0.2</Version>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
         <RepositoryUrl>https://github.com/D9bolic/D9bolic.Api.Client.Jira.git</RepositoryUrl>
         <RepositoryType>git</RepositoryType>
         <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
@@ -39,5 +40,9 @@
         <AdditionalFiles Include="*.client.nswag" />
         <None Remove="*.client" />
         <None Remove="*.client.nswag" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <None Include="README.md" Pack="true" PackagePath="\" />
     </ItemGroup>
 </Project>
